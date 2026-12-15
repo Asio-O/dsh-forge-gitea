@@ -1,0 +1,12 @@
+# Example bundle patch for dsh-forge-gitea. Replace the instance values with your
+# own Gitea base URL. `host` is the DSH-internal host identity; keep it unique when
+# another forge provider serves the same machine (for a sub-path deployment such as
+# https://example.com/gitea, `host` may be `example.com/gitea`).
+- insert:
+    - id: forge-gitea
+      name: 'dsh-forge-gitea'
+      config:
+        gtCommand: 'gt'
+        instances:
+          - host: gitea.example.com
+            url: 'https://gitea.example.com'

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GitLab path-prefix provider">
+  <rect width="64" height="64" rx="14" fill="#1F75CB"/>
+  <path d="M32 9 22 30l10 5 10-5L32 9Z" fill="#ffffff" opacity="0.95"/>
+  <path d="M22 30 16 43l16 12 16-12-6-13-10 5-10-5Z" fill="#ffffff" opacity="0.75"/>
+  <circle cx="16" cy="43" r="3.2" fill="#1F75CB"/>
+  <circle cx="48" cy="43" r="3.2" fill="#1F75CB"/>
+</svg>

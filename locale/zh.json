@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gitea 代码托管",
+    "description": "通过 Gitea 命令行工具 gt 读取 Pull Request 的 Gitea provider，支持部署在子路径（如 http://host/gitea）的 Gitea。"
+  }
+}

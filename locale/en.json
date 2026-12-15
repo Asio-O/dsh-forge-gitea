@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gitea provider",
+    "description": "Gitea forge provider that reads pull requests through the Gitea CLI (gt), including a Gitea served under a path prefix such as http://host/gitea."
+  }
+}

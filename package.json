@@ -1,0 +1,59 @@
+{
+  "name": "dsh-forge-gitea",
+  "version": "0.1.0",
+  "description": "Gitea forge provider for DeepSeek Harness (DSH), reading pull requests through the Gitea CLI `gt`",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib/index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "deepseek",
+    "gitea",
+    "forge",
+    "code-review",
+    "pull-request",
+    "gt"
+  ],
+  "author": "Asio-O",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Asio-O/dsh-forge-gitea.git"
+  },
+  "homepage": "https://github.com/Asio-O/dsh-forge-gitea#readme",
+  "bugs": {
+    "url": "https://github.com/Asio-O/dsh-forge-gitea/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dependencies": {
+    "@deepseek-ai/cordis": "4.2.0",
+    "@deepseek-ai/dsh-experimental-forge": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-subprocess": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-timeout": "0.3.0-rc.2",
+    "@deepseek-ai/schemastery": "3.20.0",
+    "execa": "^10.0.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
