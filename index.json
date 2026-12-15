@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Asio-O DSH plugins",
+    "zh": "Asio-O DSH 插件"
+  },
+  "description": {
+    "en": "Community DeepSeek Harness bundles published by Asio-O.",
+    "zh": "Asio-O 发布的 DeepSeek Harness 社区插件。"
+  },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-forge-gitea",
+      "title": {
+        "en": "Gitea forge",
+        "zh": "Gitea 代码评审"
+      },
+      "description": {
+        "en": "Reads Gitea pull requests through the logged-in Gitea CLI `gt` for DSH code review: status, diffs, review threads, comments and merges.",
+        "zh": "通过已登录的 Gitea 命令行工具 gt 读取 Pull Request，为 DSH 代码评审提供状态、差异、评审讨论、评论与合并。"
+      },
+      "icon": "icon.svg",
+      "author": "Asio-O",
+      "homepage": "https://github.com/Asio-O/dsh-forge-gitea#readme",
+      "repository": {
+        "url": "https://github.com/Asio-O/dsh-forge-gitea"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "gitea",
+          "forge",
+          "code-review",
+          "pull-request"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797326266,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Asio-O/dsh-forge-gitea",
+            "commit": "443bdac8bc48fee6e6715834d8ccd27724d1e138"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
